@@ -145,19 +145,19 @@ body {
   transform: scale(1.03);
 }
 
-.footer h1,
+.footer h4,
 .footer p {
   margin: 6px 0;
 }
 
 /* Footer underline effect using span */
-.footer h1 span,
+.footer h4 span,
 .footer p span {
   position: relative;
   display: inline-block; /* width matches text only */
 }
 
-.footer h1 span::after,
+.footer h4 span::after,
 .footer p span::after {
   content: "";
   position: absolute;
@@ -169,7 +169,7 @@ body {
   transition: width 0.3s ease;
 }
 
-.footer h1 span:hover::after,
+.footer h4 span:hover::after,
 .footer p span:hover::after {
   width: 100%;
 }
@@ -184,10 +184,20 @@ Responsive Design
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .grid-container {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: auto;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+    width: 90vw;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+  .box{
+    width: 100%;
+
   }
   .header h1, .footer h1 { font-size: 1.6rem; }
   .header p, .footer p { font-size: 0.9rem; }
