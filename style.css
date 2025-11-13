@@ -1,11 +1,11 @@
 :root {
-  --box-color: #2e8b57; /* dark olive green */
+  --box-color: #2e8b57; 
   --text-color: #ecf0f1;
   --gap: 12px;
   --box-radius: 8px;
 }
 
-/* Reset */
+
 * {
   margin: 0;
   padding: 0;
@@ -13,7 +13,6 @@
   font-family: 'Segoe UI', sans-serif;
 }
 
-/* Body */
 body {
   background-color: #121212;
   color: var(--text-color);
@@ -21,11 +20,10 @@ body {
   overflow-x: hidden;
 }
 
-/* Header */
 .header {
   width: 100%;
   padding: 25px 0;
-  background: linear-gradient(135deg, #1a1a1a, #2e8b57, #1a1a1a); /* black → dark green */
+  background: linear-gradient(135deg, #1a1a1a, #2e8b57, #1a1a1a); 
   color: var(--text-color);
   text-align: center;
   box-shadow: 0 4px 12px rgba(0,0,0,0.5);
@@ -41,11 +39,10 @@ body {
   margin: 6px 0;
 }
 
-/* Underline effect only under text using span */
 .header h1 span,
 .header p span {
   position: relative;
-  display: inline-block; /* matches text width only */
+  display: inline-block; 
 }
 
 .header h1 span::after,
@@ -56,7 +53,7 @@ body {
   bottom: -4px;
   width: 0%;
   height: 2px;
-  background-color: #a0ff7f; /* matches boxes */
+  background-color: #a0ff7f; 
   transition: width 0.3s ease;
 }
 
@@ -65,7 +62,6 @@ body {
   width: 100%;
 }
 
-/* Grid Container */
 .grid-container {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -77,7 +73,6 @@ body {
   min-height: 80vh;
 }
 
-/* Boxes */
 .box {
   display: flex;
   justify-content: center;
@@ -90,7 +85,7 @@ body {
   box-shadow: 0 3px 10px rgba(0,0,0,0.4);
 }
 
-/* Hover effect: scale + tiny rotation + glow */
+
 .box:hover {
   transform: scale(1.08) rotate(1deg);
   box-shadow: 
@@ -130,11 +125,11 @@ body {
 .box27 { grid-column: 6; grid-row: 11 / 12; }
 .box28 { grid-column: 6; grid-row: 12 / 13; }
 
-/* Footer */
+
 .footer {
   width: 100%;
   padding: 25px 0;
-  background: linear-gradient(135deg, #1a1a1a, #2e8b57, #1a1a1a); /* same as header gradient */
+  background: linear-gradient(135deg, #1a1a1a, #2e8b57, #1a1a1a); 
   color: var(--text-color);
   text-align: center;
   box-shadow: 0 -4px 12px rgba(0,0,0,0.5);
@@ -150,11 +145,10 @@ body {
   margin: 6px 0;
 }
 
-/* Footer underline effect using span */
 .footer h4 span,
 .footer p span {
   position: relative;
-  display: inline-block; /* width matches text only */
+  display: inline-block; 
 }
 
 .footer h4 span::after,
@@ -174,9 +168,6 @@ body {
   width: 100%;
 }
 
-/* -----------------------------
-Responsive Design
------------------------------- */
 @media (max-width: 1024px) {
   .grid-container {
     grid-template-columns: repeat(3, 1fr);
